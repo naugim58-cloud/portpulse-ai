@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:27:26+09:00",
+  "updatedAt": "2026-12-05T22:38:32+09:00",
   "source": "해양수산부_선박운항정보",
   "endpoint": "https://apis.data.go.kr/1192000/VsslEtrynd5/Info5",
   "records": [
@@ -213,6 +213,19 @@
     },
     {
       "portName": "부산",
+      "vesselName": "CORCOVADO",
+      "callSign": "D5HF3",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "YANGSHAN",
+      "nextPort": "CARTAGENA",
+      "destinationPort": "CARTAGENA",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
       "vesselName": "ENERGY ACHILLES",
       "callSign": "MKIH9",
       "entryType": "",
@@ -291,19 +304,6 @@
     },
     {
       "portName": "부산",
-      "vesselName": "CORCOVADO",
-      "callSign": "D5HF3",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "YANGSHAN",
-      "nextPort": "CARTAGENA",
-      "destinationPort": "CARTAGENA",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
       "vesselName": "페데랄 아이비아이에스",
       "callSign": "3EA2589",
       "entryType": "",
@@ -312,19 +312,6 @@
       "departurePort": "KASADO",
       "nextPort": "GRAYS HARBOR CITY",
       "destinationPort": "GRAYS HARBOR CITY",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
-      "vesselName": "NEKSU",
-      "callSign": "5VET7",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "VLADIVOSTOK",
-      "nextPort": "VLADIVOSTOK",
-      "destinationPort": "VLADIVOSTOK",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -414,8 +401,8 @@
       "entryAt": "",
       "departureAt": "",
       "departurePort": "IMABARI",
-      "nextPort": "",
-      "destinationPort": "",
+      "nextPort": "ZHENJIANG",
+      "destinationPort": "ZHENJIANG",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -455,32 +442,6 @@
       "departurePort": "LANSHAN PT",
       "nextPort": "VANCOUVER",
       "destinationPort": "VANCOUVER",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
-      "vesselName": "CSCL STAR",
-      "callSign": "VRHM7",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "QINGDAO",
-      "nextPort": "QINGDAO",
-      "destinationPort": "QINGDAO",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
-      "vesselName": "ONE OWL",
-      "callSign": "7KBK",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "QINGDAO",
-      "nextPort": "",
-      "destinationPort": "",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -564,6 +525,19 @@
     },
     {
       "portName": "부산",
+      "vesselName": "ONE OWL",
+      "callSign": "7KBK",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "QINGDAO",
+      "nextPort": "NINGBO",
+      "destinationPort": "NINGBO",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
       "vesselName": "HE YANG",
       "callSign": "BKTC6",
       "entryType": "",
@@ -585,6 +559,19 @@
       "departurePort": "대산",
       "nextPort": "",
       "destinationPort": "",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
+      "vesselName": "CSCL STAR",
+      "callSign": "VRHM7",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "QINGDAO",
+      "nextPort": "QINGDAO",
+      "destinationPort": "QINGDAO",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -652,12 +639,25 @@
       "destinationPort": "OSAKA",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
+      "vesselName": "스카이 빅토리아",
+      "callSign": "D8DJ",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "NINGBO",
+      "nextPort": "울산",
+      "destinationPort": "NINGBO",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
     }
   ],
   "traffic": {
     "source": "한국해양교통안전공단_실시간 교통정보",
     "endpoint": "https://apis.data.go.kr/B554035/realtime/get_realtime",
-    "updatedAt": "2026-12-05T13:27:26+09:00",
+    "updatedAt": "2026-12-05T22:38:32+09:00",
     "records": [
       {
         "latitude": null,
@@ -4667,74 +4667,74 @@
     "부산신항": {
       "latitude": 35.05,
       "longitude": 128.83,
-      "observedAt": "2026-12-05T13:15",
-      "windSpeedKn": 10.5,
-      "windDirectionDeg": 74,
-      "temperatureC": 11.3,
-      "waveHeightM": 0.14,
-      "waveDirectionDeg": 136,
-      "wavePeriodS": 4.7,
-      "swellHeightM": 0.1
+      "observedAt": "2026-12-05T22:30",
+      "windSpeedKn": 14.5,
+      "windDirectionDeg": 219,
+      "temperatureC": 18.7,
+      "waveHeightM": 0.92,
+      "waveDirectionDeg": 199,
+      "wavePeriodS": 4.3,
+      "swellHeightM": 0.4
     },
     "북항": {
       "latitude": 35.11,
       "longitude": 129.04,
-      "observedAt": "2026-12-05T13:15",
-      "windSpeedKn": 7.4,
-      "windDirectionDeg": 67,
-      "temperatureC": 12.5,
-      "waveHeightM": 0.24,
-      "waveDirectionDeg": 116,
-      "wavePeriodS": 5.7,
-      "swellHeightM": 0.18
+      "observedAt": "2026-12-05T22:30",
+      "windSpeedKn": 16.6,
+      "windDirectionDeg": 217,
+      "temperatureC": 19.0,
+      "waveHeightM": 1.3,
+      "waveDirectionDeg": 192,
+      "wavePeriodS": 4.95,
+      "swellHeightM": 0.62
     },
     "감천항": {
       "latitude": 35.05,
       "longitude": 129.01,
-      "observedAt": "2026-12-05T13:15",
-      "windSpeedKn": 9.3,
-      "windDirectionDeg": 69,
-      "temperatureC": 13.0,
-      "waveHeightM": 0.28,
-      "waveDirectionDeg": 90,
-      "wavePeriodS": 6.3,
-      "swellHeightM": 0.24
+      "observedAt": "2026-12-05T22:30",
+      "windSpeedKn": 24.2,
+      "windDirectionDeg": 215,
+      "temperatureC": 19.0,
+      "waveHeightM": 1.58,
+      "waveDirectionDeg": 197,
+      "wavePeriodS": 5.05,
+      "swellHeightM": 0.38
     },
     "다대포항": {
       "latitude": 35.04,
       "longitude": 128.97,
-      "observedAt": "2026-12-05T13:15",
-      "windSpeedKn": 9.3,
-      "windDirectionDeg": 69,
-      "temperatureC": 12.6,
-      "waveHeightM": 0.24,
-      "waveDirectionDeg": 113,
-      "wavePeriodS": 5.8,
-      "swellHeightM": 0.18
+      "observedAt": "2026-12-05T22:30",
+      "windSpeedKn": 24.2,
+      "windDirectionDeg": 215,
+      "temperatureC": 18.6,
+      "waveHeightM": 1.34,
+      "waveDirectionDeg": 195,
+      "wavePeriodS": 4.85,
+      "swellHeightM": 0.44
     },
     "남항": {
       "latitude": 35.08,
       "longitude": 129.03,
-      "observedAt": "2026-12-05T13:15",
-      "windSpeedKn": 6.6,
-      "windDirectionDeg": 75,
-      "temperatureC": 11.9,
-      "waveHeightM": 0.28,
-      "waveDirectionDeg": 90,
-      "wavePeriodS": 6.3,
-      "swellHeightM": 0.24
+      "observedAt": "2026-12-05T22:30",
+      "windSpeedKn": 13.8,
+      "windDirectionDeg": 218,
+      "temperatureC": 19.0,
+      "waveHeightM": 1.58,
+      "waveDirectionDeg": 197,
+      "wavePeriodS": 5.05,
+      "swellHeightM": 0.38
     },
     "영도 크루즈터미널": {
       "latitude": 35.08,
       "longitude": 129.07,
-      "observedAt": "2026-12-05T13:15",
-      "windSpeedKn": 7.4,
-      "windDirectionDeg": 67,
-      "temperatureC": 12.1,
-      "waveHeightM": 0.28,
-      "waveDirectionDeg": 90,
-      "wavePeriodS": 6.3,
-      "swellHeightM": 0.24
+      "observedAt": "2026-12-05T22:30",
+      "windSpeedKn": 16.6,
+      "windDirectionDeg": 217,
+      "temperatureC": 18.7,
+      "waveHeightM": 1.58,
+      "waveDirectionDeg": 197,
+      "wavePeriodS": 5.05,
+      "swellHeightM": 0.38
     }
   },
   "weatherSource": "Open-Meteo Marine 실시간 관측/예보"
