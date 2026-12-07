@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:59:23+09:00",
+  "updatedAt": "2026-12-07T10:06:10+09:00",
   "source": "해양수산부_선박운항정보",
   "endpoint": "https://apis.data.go.kr/1192000/VsslEtrynd5/Info5",
   "records": [
@@ -96,19 +96,6 @@
     },
     {
       "portName": "부산",
-      "vesselName": "KMTC NAGOYA",
-      "callSign": "HO3256",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "광양",
-      "nextPort": "HONG KONG",
-      "destinationPort": "HONG KONG",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
       "vesselName": "EASLINE KWANGYANG",
       "callSign": "HOLT",
       "entryType": "",
@@ -122,19 +109,6 @@
     },
     {
       "portName": "부산",
-      "vesselName": "KAI HANG 5",
-      "callSign": "3E4660",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "VLADIVOSTOK",
-      "nextPort": "VLADIVOSTOK",
-      "destinationPort": "VLADIVOSTOK",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
       "vesselName": "CRYSTAL ANIVA",
       "callSign": "UBXZ6",
       "entryType": "",
@@ -143,6 +117,19 @@
       "departurePort": "VLADIVOSTOK",
       "nextPort": "",
       "destinationPort": "",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
+      "vesselName": "KMTC NAGOYA",
+      "callSign": "HO3256",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "광양",
+      "nextPort": "HONG KONG",
+      "destinationPort": "HONG KONG",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -200,32 +187,6 @@
     },
     {
       "portName": "부산",
-      "vesselName": "센다이 트레이더",
-      "callSign": "D7HW",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "VLADIVOSTOK",
-      "nextPort": "VLADIVOSTOK",
-      "destinationPort": "VLADIVOSTOK",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
-      "vesselName": "세주파이오니아호",
-      "callSign": "018817",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "제주",
-      "nextPort": "",
-      "destinationPort": "",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
       "vesselName": "부광호",
       "callSign": "190008",
       "entryType": "",
@@ -234,6 +195,19 @@
       "departurePort": "울산",
       "nextPort": "광양",
       "destinationPort": "광양",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
+      "vesselName": "센다이 트레이더",
+      "callSign": "D7HW",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "VLADIVOSTOK",
+      "nextPort": "VLADIVOSTOK",
+      "destinationPort": "VLADIVOSTOK",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -271,8 +245,8 @@
       "entryAt": "",
       "departureAt": "",
       "departurePort": "SHIMONOSEKI",
-      "nextPort": "",
-      "destinationPort": "",
+      "nextPort": "SHIMONOSEKI",
+      "destinationPort": "SHIMONOSEKI",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -299,6 +273,32 @@
       "departurePort": "울산",
       "nextPort": "",
       "destinationPort": "",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
+      "vesselName": "세주파이오니아호",
+      "callSign": "018817",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "제주",
+      "nextPort": "제주",
+      "destinationPort": "제주",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
+      "vesselName": "KAI HANG 5",
+      "callSign": "3E4660",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "VLADIVOSTOK",
+      "nextPort": "VLADIVOSTOK",
+      "destinationPort": "VLADIVOSTOK",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -377,19 +377,6 @@
       "departurePort": "MOJI/KITAKYUSHU",
       "nextPort": "",
       "destinationPort": "",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
-      "vesselName": "디케이 이토니아",
-      "callSign": "D7HS",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "당진",
-      "nextPort": "MIZUSHIMA",
-      "destinationPort": "MIZUSHIMA",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -538,6 +525,19 @@
     },
     {
       "portName": "부산",
+      "vesselName": "디케이 이토니아",
+      "callSign": "D7HS",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "당진",
+      "nextPort": "MIZUSHIMA",
+      "destinationPort": "MIZUSHIMA",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
       "vesselName": "우진1호",
       "callSign": "060821",
       "entryType": "",
@@ -585,6 +585,19 @@
       "departurePort": "KORSAKOV",
       "nextPort": "",
       "destinationPort": "",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
+      "vesselName": "라피스 어로우",
+      "callSign": "C6VH5",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "마산",
+      "nextPort": "TACOMA",
+      "destinationPort": "TACOMA",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -639,25 +652,12 @@
       "destinationPort": "울산",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
-      "vesselName": "MSC CARMELITA",
-      "callSign": "5LMW3",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "NINGBO",
-      "nextPort": "LONG BEACH",
-      "destinationPort": "LONG BEACH",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
     }
   ],
   "traffic": {
     "source": "한국해양교통안전공단_실시간 교통정보",
     "endpoint": "https://apis.data.go.kr/B554035/realtime/get_realtime",
-    "updatedAt": "2026-12-07T03:59:23+09:00",
+    "updatedAt": "2026-12-07T10:06:10+09:00",
     "records": [
       {
         "latitude": null,
@@ -4667,74 +4667,74 @@
     "부산신항": {
       "latitude": 35.05,
       "longitude": 128.83,
-      "observedAt": "2026-12-07T03:45",
-      "windSpeedKn": 12.5,
-      "windDirectionDeg": 59,
-      "temperatureC": 15.5,
-      "waveHeightM": 0.84,
-      "waveDirectionDeg": 71,
-      "wavePeriodS": 4.35,
-      "swellHeightM": 0.34
+      "observedAt": "2026-12-07T10:00",
+      "windSpeedKn": 13.2,
+      "windDirectionDeg": 64,
+      "temperatureC": 16.1,
+      "waveHeightM": 0.86,
+      "waveDirectionDeg": 73,
+      "wavePeriodS": 4.85,
+      "swellHeightM": 0.52
     },
     "북항": {
       "latitude": 35.11,
       "longitude": 129.04,
-      "observedAt": "2026-12-07T03:45",
-      "windSpeedKn": 13.2,
-      "windDirectionDeg": 59,
-      "temperatureC": 15.8,
-      "waveHeightM": 1.04,
-      "waveDirectionDeg": 72,
-      "wavePeriodS": 5.15,
-      "swellHeightM": 0.62
+      "observedAt": "2026-12-07T10:00",
+      "windSpeedKn": 12.0,
+      "windDirectionDeg": 61,
+      "temperatureC": 16.5,
+      "waveHeightM": 1.14,
+      "waveDirectionDeg": 74,
+      "wavePeriodS": 5.95,
+      "swellHeightM": 0.88
     },
     "감천항": {
       "latitude": 35.05,
       "longitude": 129.01,
-      "observedAt": "2026-12-07T03:45",
-      "windSpeedKn": 16.6,
-      "windDirectionDeg": 61,
-      "temperatureC": 16.2,
-      "waveHeightM": 1.46,
-      "waveDirectionDeg": 62,
-      "wavePeriodS": 5.4,
-      "swellHeightM": 0.38
+      "observedAt": "2026-12-07T10:00",
+      "windSpeedKn": 15.3,
+      "windDirectionDeg": 64,
+      "temperatureC": 16.7,
+      "waveHeightM": 1.52,
+      "waveDirectionDeg": 66,
+      "wavePeriodS": 6.1,
+      "swellHeightM": 0.68
     },
     "다대포항": {
       "latitude": 35.04,
       "longitude": 128.97,
-      "observedAt": "2026-12-07T03:45",
-      "windSpeedKn": 16.6,
-      "windDirectionDeg": 61,
-      "temperatureC": 15.8,
-      "waveHeightM": 1.22,
-      "waveDirectionDeg": 65,
-      "wavePeriodS": 5.0,
-      "swellHeightM": 0.32
+      "observedAt": "2026-12-07T10:00",
+      "windSpeedKn": 15.3,
+      "windDirectionDeg": 64,
+      "temperatureC": 16.3,
+      "waveHeightM": 1.28,
+      "waveDirectionDeg": 70,
+      "wavePeriodS": 5.7,
+      "swellHeightM": 0.6
     },
     "남항": {
       "latitude": 35.08,
       "longitude": 129.03,
-      "observedAt": "2026-12-07T03:45",
-      "windSpeedKn": 9.9,
-      "windDirectionDeg": 62,
-      "temperatureC": 15.5,
-      "waveHeightM": 1.46,
-      "waveDirectionDeg": 62,
-      "wavePeriodS": 5.4,
-      "swellHeightM": 0.38
+      "observedAt": "2026-12-07T10:00",
+      "windSpeedKn": 9.7,
+      "windDirectionDeg": 65,
+      "temperatureC": 16.3,
+      "waveHeightM": 1.52,
+      "waveDirectionDeg": 66,
+      "wavePeriodS": 6.1,
+      "swellHeightM": 0.68
     },
     "영도 크루즈터미널": {
       "latitude": 35.08,
       "longitude": 129.07,
-      "observedAt": "2026-12-07T03:45",
-      "windSpeedKn": 13.2,
-      "windDirectionDeg": 59,
-      "temperatureC": 15.5,
-      "waveHeightM": 1.46,
-      "waveDirectionDeg": 62,
-      "wavePeriodS": 5.4,
-      "swellHeightM": 0.38
+      "observedAt": "2026-12-07T10:00",
+      "windSpeedKn": 12.0,
+      "windDirectionDeg": 61,
+      "temperatureC": 16.1,
+      "waveHeightM": 1.52,
+      "waveDirectionDeg": 66,
+      "wavePeriodS": 6.1,
+      "swellHeightM": 0.68
     }
   },
   "weatherSource": "Open-Meteo Marine 실시간 관측/예보"
