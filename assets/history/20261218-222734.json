@@ -1,0 +1,80 @@
+{
+  "updatedAt": "2026-12-18T22:27:34+09:00",
+  "source": "해양수산부_선박운항정보",
+  "endpoint": "https://apis.data.go.kr/1192000/VsslEtrynd5/Info5",
+  "records": [],
+  "traffic": {
+    "source": "한국해양교통안전공단_실시간 교통정보",
+    "endpoint": "https://apis.data.go.kr/B554035/realtime/get_realtime",
+    "updatedAt": "2026-12-18T22:27:34+09:00",
+    "records": [],
+    "error": "<urlopen error timed out>"
+  },
+  "error": "<urlopen error timed out>",
+  "weather": {
+    "부산신항": {
+      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+    },
+    "북항": {
+      "latitude": 35.11,
+      "longitude": 129.04,
+      "observedAt": "2026-12-18T22:15",
+      "windSpeedKn": 11.9,
+      "windDirectionDeg": 322,
+      "temperatureC": 4.4,
+      "waveHeightM": 0.12,
+      "waveDirectionDeg": 1,
+      "wavePeriodS": 4.0,
+      "swellHeightM": 0.06
+    },
+    "감천항": {
+      "latitude": 35.05,
+      "longitude": 129.01,
+      "observedAt": "2026-12-18T22:15",
+      "windSpeedKn": 15.9,
+      "windDirectionDeg": 332,
+      "temperatureC": 4.9,
+      "waveHeightM": 0.26,
+      "waveDirectionDeg": 346,
+      "wavePeriodS": 2.75,
+      "swellHeightM": 0.08
+    },
+    "다대포항": {
+      "latitude": 35.04,
+      "longitude": 128.97,
+      "observedAt": "2026-12-18T22:15",
+      "windSpeedKn": 15.9,
+      "windDirectionDeg": 332,
+      "temperatureC": 4.5,
+      "waveHeightM": 0.24,
+      "waveDirectionDeg": 348,
+      "wavePeriodS": 2.45,
+      "swellHeightM": 0.06
+    },
+    "남항": {
+      "latitude": 35.08,
+      "longitude": 129.03,
+      "observedAt": "2026-12-18T22:15",
+      "windSpeedKn": 10.5,
+      "windDirectionDeg": 329,
+      "temperatureC": 3.7,
+      "waveHeightM": 0.26,
+      "waveDirectionDeg": 346,
+      "wavePeriodS": 2.75,
+      "swellHeightM": 0.08
+    },
+    "영도 크루즈터미널": {
+      "latitude": 35.08,
+      "longitude": 129.07,
+      "observedAt": "2026-12-18T22:15",
+      "windSpeedKn": 11.9,
+      "windDirectionDeg": 322,
+      "temperatureC": 4.0,
+      "waveHeightM": 0.26,
+      "waveDirectionDeg": 346,
+      "wavePeriodS": 2.75,
+      "swellHeightM": 0.08
+    }
+  },
+  "weatherSource": "Open-Meteo Marine 실시간 관측/예보"
+}
