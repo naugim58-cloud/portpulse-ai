@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:20:25+09:00",
+  "updatedAt": "2026-12-20T08:12:41+09:00",
   "source": "해양수산부_선박운항정보",
   "endpoint": "https://apis.data.go.kr/1192000/VsslEtrynd5/Info5",
   "records": [
@@ -336,8 +336,8 @@
       "entryAt": "",
       "departureAt": "",
       "departurePort": "OCEAN DISTRICT",
-      "nextPort": "",
-      "destinationPort": "",
+      "nextPort": "SHIDAO PT",
+      "destinationPort": "SHIDAO PT",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -375,8 +375,8 @@
       "entryAt": "",
       "departureAt": "",
       "departurePort": "OCEAN DISTRICT",
-      "nextPort": "",
-      "destinationPort": "",
+      "nextPort": "SHIDAO PT",
+      "destinationPort": "SHIDAO PT",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -401,8 +401,8 @@
       "entryAt": "",
       "departureAt": "",
       "departurePort": "OCEAN DISTRICT",
-      "nextPort": "",
-      "destinationPort": "",
+      "nextPort": "SHIDAO PT",
+      "destinationPort": "SHIDAO PT",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -538,19 +538,6 @@
     },
     {
       "portName": "부산",
-      "vesselName": "아람",
-      "callSign": "176801",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "울산",
-      "nextPort": "여수",
-      "destinationPort": "여수",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
       "vesselName": "201해송호",
       "callSign": "D9AG",
       "entryType": "",
@@ -652,12 +639,25 @@
       "destinationPort": "MIZUSHIMA",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
+      "vesselName": "GSL LYDIA",
+      "callSign": "5LLT6",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "SHANGHAI",
+      "nextPort": "HOUSTON",
+      "destinationPort": "HOUSTON",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
     }
   ],
   "traffic": {
     "source": "한국해양교통안전공단_실시간 교통정보",
     "endpoint": "https://apis.data.go.kr/B554035/realtime/get_realtime",
-    "updatedAt": "2026-12-20T05:20:25+09:00",
+    "updatedAt": "2026-12-20T08:12:41+09:00",
     "records": [
       {
         "latitude": null,
@@ -4667,74 +4667,74 @@
     "부산신항": {
       "latitude": 35.05,
       "longitude": 128.83,
-      "observedAt": "2026-12-20T05:15",
-      "windSpeedKn": 14.4,
-      "windDirectionDeg": 356,
-      "temperatureC": 2.8,
-      "waveHeightM": 0.44,
-      "waveDirectionDeg": 4,
-      "wavePeriodS": 2.95,
-      "swellHeightM": 0.16
+      "observedAt": "2026-12-20T08:00",
+      "windSpeedKn": 13.2,
+      "windDirectionDeg": 351,
+      "temperatureC": 3.1,
+      "waveHeightM": 0.46,
+      "waveDirectionDeg": 13,
+      "wavePeriodS": 3.3,
+      "swellHeightM": 0.24
     },
     "북항": {
       "latitude": 35.11,
       "longitude": 129.04,
-      "observedAt": "2026-12-20T05:15",
-      "windSpeedKn": 10.9,
-      "windDirectionDeg": 345,
-      "temperatureC": 3.3,
-      "waveHeightM": 0.42,
-      "waveDirectionDeg": 35,
-      "wavePeriodS": 4.15,
-      "swellHeightM": 0.3
+      "observedAt": "2026-12-20T08:00",
+      "windSpeedKn": 11.3,
+      "windDirectionDeg": 333,
+      "temperatureC": 2.8,
+      "waveHeightM": 0.5,
+      "waveDirectionDeg": 43,
+      "wavePeriodS": 4.75,
+      "swellHeightM": 0.42
     },
     "감천항": {
       "latitude": 35.05,
       "longitude": 129.01,
-      "observedAt": "2026-12-20T05:15",
-      "windSpeedKn": 13.7,
-      "windDirectionDeg": 349,
-      "temperatureC": 2.9,
-      "waveHeightM": 0.72,
-      "waveDirectionDeg": 23,
-      "wavePeriodS": 3.95,
-      "swellHeightM": 0.34
+      "observedAt": "2026-12-20T08:00",
+      "windSpeedKn": 15.0,
+      "windDirectionDeg": 342,
+      "temperatureC": 2.7,
+      "waveHeightM": 0.78,
+      "waveDirectionDeg": 31,
+      "wavePeriodS": 4.55,
+      "swellHeightM": 0.56
     },
     "다대포항": {
       "latitude": 35.04,
       "longitude": 128.97,
-      "observedAt": "2026-12-20T05:15",
-      "windSpeedKn": 13.7,
-      "windDirectionDeg": 349,
-      "temperatureC": 2.5,
-      "waveHeightM": 0.6,
-      "waveDirectionDeg": 14,
-      "wavePeriodS": 3.55,
-      "swellHeightM": 0.3
+      "observedAt": "2026-12-20T08:00",
+      "windSpeedKn": 15.0,
+      "windDirectionDeg": 342,
+      "temperatureC": 2.3,
+      "waveHeightM": 0.64,
+      "waveDirectionDeg": 25,
+      "wavePeriodS": 4.05,
+      "swellHeightM": 0.44
     },
     "남항": {
       "latitude": 35.08,
       "longitude": 129.03,
-      "observedAt": "2026-12-20T05:15",
-      "windSpeedKn": 9.5,
-      "windDirectionDeg": 345,
-      "temperatureC": 1.8,
-      "waveHeightM": 0.72,
-      "waveDirectionDeg": 23,
-      "wavePeriodS": 3.95,
-      "swellHeightM": 0.34
+      "observedAt": "2026-12-20T08:00",
+      "windSpeedKn": 9.9,
+      "windDirectionDeg": 338,
+      "temperatureC": 1.4,
+      "waveHeightM": 0.78,
+      "waveDirectionDeg": 31,
+      "wavePeriodS": 4.55,
+      "swellHeightM": 0.56
     },
     "영도 크루즈터미널": {
       "latitude": 35.08,
       "longitude": 129.07,
-      "observedAt": "2026-12-20T05:15",
-      "windSpeedKn": 10.9,
-      "windDirectionDeg": 345,
-      "temperatureC": 2.9,
-      "waveHeightM": 0.72,
-      "waveDirectionDeg": 23,
-      "wavePeriodS": 3.95,
-      "swellHeightM": 0.34
+      "observedAt": "2026-12-20T08:00",
+      "windSpeedKn": 11.3,
+      "windDirectionDeg": 333,
+      "temperatureC": 2.4,
+      "waveHeightM": 0.78,
+      "waveDirectionDeg": 31,
+      "wavePeriodS": 4.55,
+      "swellHeightM": 0.56
     }
   },
   "weatherSource": "Open-Meteo Marine 실시간 관측/예보"
