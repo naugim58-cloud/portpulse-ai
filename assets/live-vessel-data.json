@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:28:39+09:00",
+  "updatedAt": "2026-12-25T05:47:56+09:00",
   "source": "해양수산부_선박운항정보",
   "endpoint": "https://apis.data.go.kr/1192000/VsslEtrynd5/Info5",
   "records": [
@@ -187,19 +187,6 @@
     },
     {
       "portName": "부산",
-      "vesselName": "WESTWOOD OLYMPIA",
-      "callSign": "9V9009",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "CHANGSHU",
-      "nextPort": "OSAKA",
-      "destinationPort": "OSAKA",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
       "vesselName": "KHASAN",
       "callSign": "UAPA7",
       "entryType": "",
@@ -208,6 +195,19 @@
       "departurePort": "NAKHODKA",
       "nextPort": "평택.당진",
       "destinationPort": "평택.당진",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
+      "vesselName": "WESTWOOD OLYMPIA",
+      "callSign": "9V9009",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "CHANGSHU",
+      "nextPort": "OSAKA",
+      "destinationPort": "OSAKA",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -325,6 +325,19 @@
       "departurePort": "여수",
       "nextPort": "울산",
       "destinationPort": "울산",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
+      "vesselName": "금일",
+      "callSign": "210023",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "울산",
+      "nextPort": "",
+      "destinationPort": "",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -639,25 +652,12 @@
       "destinationPort": "",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
-      "vesselName": "MSC WIND II",
-      "callSign": "ELWZ5",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "OSAKA",
-      "nextPort": "KOBE",
-      "destinationPort": "KOBE",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
     }
   ],
   "traffic": {
     "source": "한국해양교통안전공단_실시간 교통정보",
     "endpoint": "https://apis.data.go.kr/B554035/realtime/get_realtime",
-    "updatedAt": "2026-12-25T00:28:39+09:00",
+    "updatedAt": "2026-12-25T05:47:56+09:00",
     "records": [
       {
         "latitude": null,
@@ -4667,74 +4667,74 @@
     "부산신항": {
       "latitude": 35.05,
       "longitude": 128.83,
-      "observedAt": "2026-12-25T00:15",
-      "windSpeedKn": 5.8,
-      "windDirectionDeg": 360,
-      "temperatureC": 10.0,
-      "waveHeightM": 0.12,
-      "waveDirectionDeg": 86,
-      "wavePeriodS": 2.55,
-      "swellHeightM": 0.1
+      "observedAt": "2026-12-25T05:45",
+      "windSpeedKn": 14.5,
+      "windDirectionDeg": 325,
+      "temperatureC": 7.2,
+      "waveHeightM": 0.2,
+      "waveDirectionDeg": 71,
+      "wavePeriodS": 2.25,
+      "swellHeightM": 0.12
     },
     "북항": {
       "latitude": 35.11,
       "longitude": 129.04,
-      "observedAt": "2026-12-25T00:15",
-      "windSpeedKn": 7.1,
-      "windDirectionDeg": 325,
-      "temperatureC": 8.7,
-      "waveHeightM": 0.14,
-      "waveDirectionDeg": 79,
-      "wavePeriodS": 3.05,
-      "swellHeightM": 0.1
+      "observedAt": "2026-12-25T05:45",
+      "windSpeedKn": 11.8,
+      "windDirectionDeg": 319,
+      "temperatureC": 7.2,
+      "waveHeightM": 0.2,
+      "waveDirectionDeg": 77,
+      "wavePeriodS": 3.4,
+      "swellHeightM": 0.14
     },
     "감천항": {
       "latitude": 35.05,
       "longitude": 129.01,
-      "observedAt": "2026-12-25T00:15",
-      "windSpeedKn": 9.3,
-      "windDirectionDeg": 339,
-      "temperatureC": 9.3,
-      "waveHeightM": 0.18,
-      "waveDirectionDeg": 72,
-      "wavePeriodS": 3.2,
-      "swellHeightM": 0.12
+      "observedAt": "2026-12-25T05:45",
+      "windSpeedKn": 15.1,
+      "windDirectionDeg": 327,
+      "temperatureC": 7.6,
+      "waveHeightM": 0.32,
+      "waveDirectionDeg": 21,
+      "wavePeriodS": 2.7,
+      "swellHeightM": 0.2
     },
     "다대포항": {
       "latitude": 35.04,
       "longitude": 128.97,
-      "observedAt": "2026-12-25T00:15",
-      "windSpeedKn": 9.3,
-      "windDirectionDeg": 339,
-      "temperatureC": 8.9,
-      "waveHeightM": 0.16,
-      "waveDirectionDeg": 81,
-      "wavePeriodS": 2.95,
-      "swellHeightM": 0.12
+      "observedAt": "2026-12-25T05:45",
+      "windSpeedKn": 15.1,
+      "windDirectionDeg": 327,
+      "temperatureC": 7.2,
+      "waveHeightM": 0.32,
+      "waveDirectionDeg": 21,
+      "wavePeriodS": 2.4,
+      "swellHeightM": 0.16
     },
     "남항": {
       "latitude": 35.08,
       "longitude": 129.03,
-      "observedAt": "2026-12-25T00:15",
-      "windSpeedKn": 6.1,
-      "windDirectionDeg": 338,
-      "temperatureC": 8.2,
-      "waveHeightM": 0.18,
-      "waveDirectionDeg": 72,
-      "wavePeriodS": 3.2,
-      "swellHeightM": 0.12
+      "observedAt": "2026-12-25T05:45",
+      "windSpeedKn": 9.8,
+      "windDirectionDeg": 325,
+      "temperatureC": 6.5,
+      "waveHeightM": 0.32,
+      "waveDirectionDeg": 21,
+      "wavePeriodS": 2.7,
+      "swellHeightM": 0.2
     },
     "영도 크루즈터미널": {
       "latitude": 35.08,
       "longitude": 129.07,
-      "observedAt": "2026-12-25T00:15",
-      "windSpeedKn": 7.1,
-      "windDirectionDeg": 325,
-      "temperatureC": 8.4,
-      "waveHeightM": 0.18,
-      "waveDirectionDeg": 72,
-      "wavePeriodS": 3.2,
-      "swellHeightM": 0.12
+      "observedAt": "2026-12-25T05:45",
+      "windSpeedKn": 11.8,
+      "windDirectionDeg": 319,
+      "temperatureC": 6.8,
+      "waveHeightM": 0.32,
+      "waveDirectionDeg": 21,
+      "wavePeriodS": 2.7,
+      "swellHeightM": 0.2
     }
   },
   "weatherSource": "Open-Meteo Marine 실시간 관측/예보"
