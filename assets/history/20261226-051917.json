@@ -1,0 +1,89 @@
+{
+  "updatedAt": "2026-12-26T05:19:17+09:00",
+  "source": "해양수산부_선박운항정보",
+  "endpoint": "https://apis.data.go.kr/1192000/VsslEtrynd5/Info5",
+  "records": [],
+  "traffic": {
+    "source": "한국해양교통안전공단_실시간 교통정보",
+    "endpoint": "https://apis.data.go.kr/B554035/realtime/get_realtime",
+    "updatedAt": "2026-12-26T05:19:17+09:00",
+    "records": [],
+    "error": "<urlopen error timed out>"
+  },
+  "error": "The read operation timed out",
+  "weather": {
+    "부산신항": {
+      "latitude": 35.05,
+      "longitude": 128.83,
+      "observedAt": "2026-12-26T05:15",
+      "windSpeedKn": 20.8,
+      "windDirectionDeg": 312,
+      "temperatureC": -4.1,
+      "waveHeightM": 0.62,
+      "waveDirectionDeg": 312,
+      "wavePeriodS": 3.0,
+      "swellHeightM": 0.04
+    },
+    "북항": {
+      "latitude": 35.11,
+      "longitude": 129.04,
+      "observedAt": "2026-12-26T05:15",
+      "windSpeedKn": 18.6,
+      "windDirectionDeg": 310,
+      "temperatureC": -5.3,
+      "waveHeightM": 0.54,
+      "waveDirectionDeg": 311,
+      "wavePeriodS": 3.4,
+      "swellHeightM": 0.16
+    },
+    "감천항": {
+      "latitude": 35.05,
+      "longitude": 129.01,
+      "observedAt": "2026-12-26T05:15",
+      "windSpeedKn": 24.2,
+      "windDirectionDeg": 312,
+      "temperatureC": -4.0,
+      "waveHeightM": 0.88,
+      "waveDirectionDeg": 310,
+      "wavePeriodS": 3.75,
+      "swellHeightM": 0.22
+    },
+    "다대포항": {
+      "latitude": 35.04,
+      "longitude": 128.97,
+      "observedAt": "2026-12-26T05:15",
+      "windSpeedKn": 24.2,
+      "windDirectionDeg": 312,
+      "temperatureC": -4.4,
+      "waveHeightM": 0.8,
+      "waveDirectionDeg": 309,
+      "wavePeriodS": 3.4,
+      "swellHeightM": 0.14
+    },
+    "남항": {
+      "latitude": 35.08,
+      "longitude": 129.03,
+      "observedAt": "2026-12-26T05:15",
+      "windSpeedKn": 16.1,
+      "windDirectionDeg": 312,
+      "temperatureC": -5.8,
+      "waveHeightM": 0.88,
+      "waveDirectionDeg": 310,
+      "wavePeriodS": 3.75,
+      "swellHeightM": 0.22
+    },
+    "영도 크루즈터미널": {
+      "latitude": 35.08,
+      "longitude": 129.07,
+      "observedAt": "2026-12-26T05:15",
+      "windSpeedKn": 18.6,
+      "windDirectionDeg": 310,
+      "temperatureC": -5.6,
+      "waveHeightM": 0.88,
+      "waveDirectionDeg": 310,
+      "wavePeriodS": 3.75,
+      "swellHeightM": 0.22
+    }
+  },
+  "weatherSource": "Open-Meteo Marine 실시간 관측/예보"
+}
