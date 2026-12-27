@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T03:59:46+09:00",
+  "updatedAt": "2026-12-28T07:49:34+09:00",
   "source": "해양수산부_선박운항정보",
   "endpoint": "https://apis.data.go.kr/1192000/VsslEtrynd5/Info5",
   "records": [
@@ -265,19 +265,6 @@
     },
     {
       "portName": "부산",
-      "vesselName": "JIN YANG",
-      "callSign": "D6A4536",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "포항",
-      "nextPort": "",
-      "destinationPort": "",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
       "vesselName": "TS SINGAPORE",
       "callSign": "V7A2823",
       "entryType": "",
@@ -395,32 +382,6 @@
     },
     {
       "portName": "부산",
-      "vesselName": "SUEZ CANAL",
-      "callSign": "D5JI7",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "NAGOYA, AICHI",
-      "nextPort": "NINGBO",
-      "destinationPort": "NINGBO",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
-      "vesselName": "HMM PRESTIGE",
-      "callSign": "D5CX8",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "SINGAPORE",
-      "nextPort": "SHANGHAI",
-      "destinationPort": "QINGDAO",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
       "vesselName": "SINOKOR NIIGATA",
       "callSign": "DSRA2",
       "entryType": "",
@@ -434,12 +395,12 @@
     },
     {
       "portName": "부산",
-      "vesselName": "MSC FEBE",
-      "callSign": "3EXK8",
+      "vesselName": "SUEZ CANAL",
+      "callSign": "D5JI7",
       "entryType": "",
       "entryAt": "",
       "departureAt": "",
-      "departurePort": "QINGDAO",
+      "departurePort": "NAGOYA, AICHI",
       "nextPort": "NINGBO",
       "destinationPort": "NINGBO",
       "expectedDepartureAt": "",
@@ -455,19 +416,6 @@
       "departurePort": "VANINO",
       "nextPort": "LANSHAN PT",
       "destinationPort": "LANSHAN PT",
-      "expectedDepartureAt": "",
-      "expectedDestinationEntryAt": ""
-    },
-    {
-      "portName": "부산",
-      "vesselName": "ONE CYGNUS",
-      "callSign": "7KEP",
-      "entryType": "",
-      "entryAt": "",
-      "departureAt": "",
-      "departurePort": "CHARLESTON",
-      "nextPort": "",
-      "destinationPort": "",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -538,6 +486,19 @@
     },
     {
       "portName": "부산",
+      "vesselName": "HMM PRESTIGE",
+      "callSign": "D5CX8",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "SINGAPORE",
+      "nextPort": "SHANGHAI",
+      "destinationPort": "QINGDAO",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
       "vesselName": "KUN YI",
       "callSign": "3EVZ9",
       "entryType": "",
@@ -546,6 +507,19 @@
       "departurePort": "HIGASHIHARIMA",
       "nextPort": "",
       "destinationPort": "",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
+      "vesselName": "MSC FEBE",
+      "callSign": "3EXK8",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "QINGDAO",
+      "nextPort": "NINGBO",
+      "destinationPort": "NINGBO",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
     },
@@ -652,12 +626,38 @@
       "destinationPort": "",
       "expectedDepartureAt": "",
       "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
+      "vesselName": "GANG YI 1",
+      "callSign": "J5BE3",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "TAICANG PT",
+      "nextPort": "",
+      "destinationPort": "",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
+    },
+    {
+      "portName": "부산",
+      "vesselName": "노바",
+      "callSign": "D7LI",
+      "entryType": "",
+      "entryAt": "",
+      "departureAt": "",
+      "departurePort": "HITAKATSU",
+      "nextPort": "HITAKATSU",
+      "destinationPort": "부산",
+      "expectedDepartureAt": "",
+      "expectedDestinationEntryAt": ""
     }
   ],
   "traffic": {
     "source": "한국해양교통안전공단_실시간 교통정보",
     "endpoint": "https://apis.data.go.kr/B554035/realtime/get_realtime",
-    "updatedAt": "2026-12-28T03:59:46+09:00",
+    "updatedAt": "2026-12-28T07:49:34+09:00",
     "records": [
       {
         "latitude": null,
@@ -4667,74 +4667,74 @@
     "부산신항": {
       "latitude": 35.05,
       "longitude": 128.83,
-      "observedAt": "2026-12-28T03:45",
-      "windSpeedKn": 15.7,
-      "windDirectionDeg": 263,
-      "temperatureC": 4.5,
-      "waveHeightM": 0.38,
-      "waveDirectionDeg": 238,
-      "wavePeriodS": 2.9,
-      "swellHeightM": 0.12
+      "observedAt": "2026-12-28T07:45",
+      "windSpeedKn": 17.7,
+      "windDirectionDeg": 255,
+      "temperatureC": 6.5,
+      "waveHeightM": 0.36,
+      "waveDirectionDeg": 234,
+      "wavePeriodS": 3.4,
+      "swellHeightM": 0.22
     },
     "북항": {
       "latitude": 35.11,
       "longitude": 129.04,
-      "observedAt": "2026-12-28T03:45",
-      "windSpeedKn": 10.7,
-      "windDirectionDeg": 268,
-      "temperatureC": 3.5,
+      "observedAt": "2026-12-28T07:45",
+      "windSpeedKn": 13.4,
+      "windDirectionDeg": 260,
+      "temperatureC": 6.1,
       "waveHeightM": 0.6,
-      "waveDirectionDeg": 237,
-      "wavePeriodS": 4.0,
-      "swellHeightM": 0.26
+      "waveDirectionDeg": 231,
+      "wavePeriodS": 4.35,
+      "swellHeightM": 0.4
     },
     "감천항": {
       "latitude": 35.05,
       "longitude": 129.01,
-      "observedAt": "2026-12-28T03:45",
-      "windSpeedKn": 16.8,
-      "windDirectionDeg": 265,
-      "temperatureC": 5.0,
+      "observedAt": "2026-12-28T07:45",
+      "windSpeedKn": 19.3,
+      "windDirectionDeg": 257,
+      "temperatureC": 7.0,
       "waveHeightM": 0.6,
-      "waveDirectionDeg": 237,
-      "wavePeriodS": 4.0,
-      "swellHeightM": 0.26
+      "waveDirectionDeg": 231,
+      "wavePeriodS": 4.35,
+      "swellHeightM": 0.4
     },
     "다대포항": {
       "latitude": 35.04,
       "longitude": 128.97,
-      "observedAt": "2026-12-28T03:45",
-      "windSpeedKn": 16.8,
-      "windDirectionDeg": 265,
-      "temperatureC": 4.6,
+      "observedAt": "2026-12-28T07:45",
+      "windSpeedKn": 19.3,
+      "windDirectionDeg": 257,
+      "temperatureC": 6.6,
       "waveHeightM": 0.9,
-      "waveDirectionDeg": 251,
-      "wavePeriodS": 4.15,
-      "swellHeightM": 0.32
+      "waveDirectionDeg": 252,
+      "wavePeriodS": 4.25,
+      "swellHeightM": 0.34
     },
     "남항": {
       "latitude": 35.08,
       "longitude": 129.03,
-      "observedAt": "2026-12-28T03:45",
-      "windSpeedKn": 9.9,
-      "windDirectionDeg": 267,
-      "temperatureC": 3.3,
+      "observedAt": "2026-12-28T07:45",
+      "windSpeedKn": 12.0,
+      "windDirectionDeg": 261,
+      "temperatureC": 5.8,
       "waveHeightM": 0.6,
-      "waveDirectionDeg": 237,
-      "wavePeriodS": 4.0,
-      "swellHeightM": 0.26
+      "waveDirectionDeg": 231,
+      "wavePeriodS": 4.35,
+      "swellHeightM": 0.4
     },
     "영도 크루즈터미널": {
       "latitude": 35.08,
       "longitude": 129.07,
-      "observedAt": "2026-12-28T03:45",
-      "windSpeedKn": 10.7,
-      "windDirectionDeg": 268,
-      "temperatureC": 3.2,
+      "observedAt": "2026-12-28T07:45",
+      "windSpeedKn": 13.4,
+      "windDirectionDeg": 260,
+      "temperatureC": 5.7,
       "waveHeightM": 0.78,
-      "waveDirectionDeg": 240,
-      "wavePeriodS": 4.65,
-      "swellHeightM": 0.4
+      "waveDirectionDeg": 232,
+      "wavePeriodS": 4.9,
+      "swellHeightM": 0.52
     }
   },
   "weatherSource": "Open-Meteo Marine 실시간 관측/예보"
